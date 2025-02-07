@@ -19,6 +19,8 @@ B2B SaaS Companies → Need better lead qualification for sales teams.
 Marketing Agencies → Improve client lead generation campaigns.
 Sales Teams → Prioritize high-converting leads, not junk data.
 Lead Generation Services → Offer enriched and scored leads to customers.
+
+
 2. Key Modules & Features
 Now, let’s break down each feature in detail.
 
